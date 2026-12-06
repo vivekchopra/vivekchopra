@@ -12,6 +12,7 @@
 
 ### writing
 
+| | |
 |---|---|
 | [The Tao of Coding with Agent Harnesses](https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnessest) | Rewriting the "Tao of Programming" for the age of coding agents|
 | [Guardrails for AI-generated code](https://www.vivekchopra.com/posts/ai-generated-code-guardrails) | A guardrails model for AI-generated code|
