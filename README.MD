@@ -14,6 +14,7 @@
 
 | | |
 |---|---|
+| [The Tao of Coding with Agent Harnesses](https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnessest) | The Tao of Coding with Agent Harnesses|
 | [Plan before you prompt](https://www.vivekchopra.com/posts/plan-before-you-prompt) | Structuring your repo for guiding AI Coding Tools|
 | [Guardrails for AI-generated code](https://www.vivekchopra.com/posts/ai-generated-code-guardrails) | A guardrails model for AI-generated code|
 | [The New SDLC](https://www.vivekchopra.com/posts/new-sdlc) | How AI tools are changing software development |
